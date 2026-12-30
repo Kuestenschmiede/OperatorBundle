@@ -49,12 +49,6 @@ class NearbyShowcaseListModuleController extends AbstractFrontendModuleControlle
     }
 
     /**
-     * @Route(
-     *      path="/gutesio/operator/nearby_showcase/{moduleId}/{position}",
-     *      name="nearby_showcase",
-     *      methods={"GET"},
-     *      requirements={"position": ".*"}
-     *  )
      * @param Request $request
      * @param $offset
      * @return JsonResponse

@@ -197,11 +197,6 @@ class ShowcaseDetailModuleController extends AbstractFrontendModuleController
     }
 
     /**
-     * @Route(
-     *      path="/gutesio/operator/showcase_detail_get_map_data",
-     *      name=ShowcaseDetailModuleController::class,
-     *      methods={"GET"}
-     *  )
      * @param Request $request
      * @param ContaoFramework $framework
      * @return JsonResponse

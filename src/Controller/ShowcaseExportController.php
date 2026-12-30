@@ -21,15 +21,11 @@ use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Annotation\Route;
 
-/**
- * Class ShowcaseExportController.
- *
- * @Route(
- *     "%contao.backend.route_prefix%/showcase/export",
- *     name="gutesio\OperatorBundle\Controller\ShowcaseExportController",
- *     defaults={"_scope"="backend", "token_check"=false}
- * )
- */
+#[Route(
+    '%contao.backend.route_prefix%/showcase/export',
+    name: 'gutesio\OperatorBundle\Controller\ShowcaseExportController',
+    defaults: ['_scope' => 'backend', 'token_check' => false]
+)]
 class ShowcaseExportController extends AbstractController
 {
 
